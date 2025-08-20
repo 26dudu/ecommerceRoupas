@@ -1,0 +1,193 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: "Inter", sans-serif;
+}
+
+label {
+  display: block;
+}
+
+body {
+  padding-bottom: 40px;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+ul {
+  list-style: none;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+input {
+  display: block;
+}
+
+header {
+  max-width: 1600px;
+  margin: 0 auto;
+  padding: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+nav {
+  display: grid;
+  gap: 10px;
+  margin-right: -220px;
+}
+
+.lista-header {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.direita-header {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 100px;
+}
+
+.carrinho {
+  max-width: 30px;
+}
+
+.input-header input {
+  background: rgba(217, 217, 217, 1);
+  border-radius: 25px;
+  border: none;
+  padding: 5px;
+}
+
+@media (max-width: 1100px) {
+  nav {
+    margin-right: 0px;
+  }
+}
+
+@media (max-width: 600px) {
+  header {
+    justify-content: center;
+  }
+  .direita-header {
+    gap: 20px;
+    justify-content: center;
+    margin-top: 10px;
+  }
+  .lista-header {
+    gap: 10px;
+  }
+  .logo {
+    margin-bottom: 20px;
+  }
+}
+
+main {
+  max-width: 1600px;
+  margin: 0 auto;
+  padding: 20px;
+  margin-top: 50px;
+  margin-bottom: 150px;
+}
+
+form {
+  max-width: 400px;
+  margin: 0 auto;
+  margin-top: 100px;
+  display: grid;
+  gap: 30px;
+}
+
+.cadastro-item input {
+  width: 100%;
+  padding: 5px;
+  border-radius: 5px;
+}
+
+form label {
+  margin-bottom: 10px;
+}
+
+footer {
+  max-width: 1600px;
+  margin: 0 auto;
+  padding: 20px;
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  border-bottom: 1px solid #000;
+  text-align: center;
+  align-items: center;
+}
+
+.esquerda-footer {
+  border-left: 1px solid #000;
+  border-right: 1px solid #000;
+}
+
+.meio-footer {
+  border-right: 1px solid #000;
+}
+
+.direita-footer {
+  border-right: 1px solid #000;
+}
+
+textarea {
+  width: 100%;
+  resize: none;
+  height: 100px;
+  padding: 5px;
+  border-radius: 5px;
+}
+
+button {
+  height: 50px;
+  cursor: pointer;
+  color: #fff;
+  background: #000;
+  border: none;
+  border-radius: 5px;
+}
+
+@media (max-width: 700px) {
+  footer {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+  .meio-footer {
+    border-left: 1px solid #000;
+  }
+
+  .direita-footer {
+    border-left: 1px solid #000;
+  }
+}
+
+a {
+  transition: 0.3s;
+}
+
+a:hover {
+  transform: translateY(5px);
+}
+
+button {
+  transition: 0.3s;
+}
+
+button:hover {
+  transform: translateY(5px);
+}
